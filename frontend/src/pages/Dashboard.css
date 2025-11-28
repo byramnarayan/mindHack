@@ -1,0 +1,133 @@
+.dashboard {
+    min-height: calc(100vh - 80px);
+    padding: 3rem 0;
+    background: var(--light-gray);
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--navy);
+}
+
+.dashboard-header p {
+    font-size: 1.125rem;
+    color: var(--text-light);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.stat-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    flex-shrink: 0;
+}
+
+.card-coral .stat-icon {
+    background: var(--gradient-coral);
+}
+
+.card-teal .stat-icon {
+    background: var(--gradient-teal);
+}
+
+.card-yellow .stat-icon {
+    background: var(--gradient-yellow);
+}
+
+.stat-content h3 {
+    font-size: 2rem;
+    margin: 0 0 0.25rem 0;
+    color: var(--navy);
+}
+
+.stat-content p {
+    margin: 0;
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+.welcome-message {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow-md);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.welcome-message h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--navy);
+}
+
+.welcome-message p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.coming-soon {
+    background: var(--gradient-yellow);
+    padding: 1.5rem;
+    border-radius: 12px;
+    color: var(--navy) !important;
+    font-weight: 600;
+    margin-top: 2rem !important;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 2rem 0;
+    }
+
+    .dashboard-header h1 {
+        font-size: 2rem;
+    }
+
+    .stats-grid {
+        gap: 1.5rem;
+    }
+
+    .welcome-message {
+        padding: 2rem;
+    }
+
+    .welcome-message h2 {
+        font-size: 1.75rem;
+    }
+}
